@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brian Kipkemoi | Website Developer</title>
+    <style>
+      body {font-family: Arial, sans-serif; margin: 0; background: #fff; color: #222; line-height: 1.6;}
+      header {background: #fff; border-bottom: 1px solid #ddd; padding: 1em 2em; display: flex; justify-content: space-between; align-items: center;}
+      header h1 {font-size: 1.2em; margin: 0;}
+      nav a {margin-left: 15px; text-decoration: none; color: #333;}
+      nav a:hover {text-decoration: underline;}
+      section {max-width: 900px; margin: auto; padding: 2em;}
+      .hero {text-align: center; padding: 3em 1em;}
+      .hero h2 {font-size: 2em; color: #3b3bff;}
+      .btn {display: inline-block; margin: 1em 0.5em; padding: 0.7em 1.5em; border-radius: 5px; text-decoration: none;}
+      .btn-primary {background: #3b3bff; color: white;}
+      .btn-outline {border: 1px solid #3b3bff; color: #3b3bff;}
+      .projects {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1em;}
+      .project {border: 1px solid #eee; padding: 1em; border-radius: 8px; transition: box-shadow 0.2s;}
+      .project:hover {box-shadow: 0 2px 8px rgba(0,0,0,0.1);}
+      footer {border-top: 1px solid #ddd; text-align: center; padding: 1.5em; font-size: 0.9em; color: #666;}
+      form input, form textarea {width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;}
+      form button {background: #3b3bff; color: white; border: none; padding: 0.7em 1.5em; border-radius: 4px; cursor: pointer;}
+      form button:hover {background: #2a2adb;}
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Brian Kipkemoi</h1>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <h2>Hi, I’m Brian Kipkemoi — a Website Developer</h2>
+      <p>I build fast, accessible, and maintainable websites using modern web technologies.</p>
+      <a href="#work" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+      <a href="https://github.com/harez8313/harez8313" class="btn btn-outline" target="_blank">GitHub</a>
+    </section>
+    <section id="work">
+      <h2>Selected Work</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Harez8313 GitHub Repository</h3>
+          <p>Collection of projects and demos — visit my GitHub to explore source code.</p>
+          <a href="https://github.com/harez8313/harez8313" target="_blank">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="project">
+        <h3>Freelance Web Developer</h3>
+        <small>Remote — 2022 to Present</small>
+        <p>Built responsive websites, integrated payment gateways, and improved performance for clients.</p>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="alert('Form not connected — please use direct contact below.'); return false;">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p>📧 <a href="mailto:ragentharez85@gmail.com">ragentharez85@gmail.com</a><br>
+         📞 <a href="tel:+254792181993">+254 792 181 993</a><br>
+         💬 <a href="https://wa.me/254792181993" target="_blank">Chat on WhatsApp</a><br>
+         🔗 <a href="https://github.com/harez8313/harez8313" target="_blank">GitHub Profile</a>
+      </p>
+    </section>
+    <footer><p>© 2025 Brian Kipkemoi. Crafted with ❤️. Built using HTML & CSS.</p></footer>
+  </body>
+</html>
